@@ -1,6 +1,6 @@
 # 🎯 HelpMind – Sistema de Gestão de Chamados com IA
 
-Plataforma inteligente para registro e gerenciamento de chamados técnicos, com automação de atendimento por inteligência artificial. Projetada para aumentar a eficiência operacional, oferecer soluções automatizadas e melhorar a experiência do usuário.
+Plataforma inteligente para registro e gerenciamento de chamados técnicos, com automação de atendimento por inteligência artificial. Projetada para aumentar a eficiência operacional, oferecer soluções automatizadas e melhorar a experiência do usuário
 
 ---
 
